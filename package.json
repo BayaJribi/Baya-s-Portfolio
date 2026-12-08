@@ -4,8 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --open",
     "build": "vite build",
+    "publish": "vite build && node scripts/publish.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
